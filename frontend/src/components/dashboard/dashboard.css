@@ -1,0 +1,6 @@
+#dashboard{
+    display: flex;
+    justify-content: space-between;
+    width: 1080px;
+
+}
